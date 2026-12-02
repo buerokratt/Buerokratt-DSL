@@ -176,7 +176,7 @@ get_signed_url:
     body:
       type: "S3"
       expiresInSec: 1800
-      configKey: "chats"
+      configKey: "chatspublic"
       filePath: ${s3FilePath}
   result: signedUrlResponse
   error: unlink_xlsx_from_fs_after_export_error
