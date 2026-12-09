@@ -11,10 +11,10 @@ SOURCE_REPOS=(
   #"buerokratt/Training-Module:v3.3.1"
   "buerokratt/Analytics-Module:v3.4.0"
   #"buerokratt/Service-Module:v3.4.0"
-  "buerokratt/Common-Services:v3.3.1"
+  #"buerokratt/Common-Services:v3.3.1"
   "buerokratt/CronManager:v3.3.1"
-  "buerokratt/Common-Knowledge:v2.0.0"
-  "buerokratt/LLM-Module:v2.0.0"
+  #"buerokratt/Common-Knowledge:v2.0.0"
+  #"buerokratt/LLM-Module:v2.0.0"
 )
 
 # Hardcoded version
