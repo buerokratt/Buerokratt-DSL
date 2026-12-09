@@ -7,12 +7,12 @@ CHANGELOG="$CENTRAL_PATH/CHANGELOG.md"
 
 # Hardcoded source repos
 SOURCE_REPOS=(
-  "buerokratt/Buerokratt-Chatbot:v3.4.1"
+  "buerokratt/Buerokratt-Chatbot:main"
   #"buerokratt/Training-Module:v3.3.1"
-  "buerokratt/Analytics-Module:v3.4.0"
+  "buerokratt/Analytics-Module:main"
   #"buerokratt/Service-Module:v3.4.0"
   #"buerokratt/Common-Services:v3.3.1"
-  "buerokratt/CronManager:v3.3.1"
+  "buerokratt/CronManager:main"
   #"buerokratt/Common-Knowledge:v2.0.0"
   #"buerokratt/LLM-Module:v2.0.0"
 )
