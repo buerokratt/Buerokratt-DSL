@@ -2,6 +2,153 @@
 
 All changes to Buerokratt-DSL from source repos.
 
+# Sync Run - 2026-12-11 08:39:04
+
+## Chatbot Changes
+### Liquibase/backoffice
+ Added/Modified: /home/runner/work/Buerokratt-DSL/Buerokratt-DSL/Liquibase/backoffice/changelog/20250211084322-add-request-nonces.sql
+
+### Ruuter/public/v2/backoffice
+Deleted: GET/services/get-services.yml
+GET/services/
+POST/llm-connections/prompts/get-prompt.yml
+POST/llm-connections/prompts/
+POST/llm-connections/cost/reset.yml
+POST/llm-connections/cost/
+POST/llm-connections/
+POST/inference/results/store.yml
+POST/inference/results/
+POST/inference/
+POST/data/update.yml
+POST/data/
+POST/ckb/agency-data-import.yml
+POST/ckb/
+
+### Ruuter/private/v2/backoffice
+Deleted: GET/prompt-configuration/get.yml
+GET/prompt-configuration/
+GET/llm/platforms.yml
+GET/llm/models.yml
+GET/llm/models-list.yml
+GET/llm/
+GET/llm-connections/cost/check.yml
+GET/llm-connections/cost/
+GET/llm-connections/production.yml
+GET/llm-connections/list.yml
+GET/llm-connections/all.yml
+GET/llm-connections/
+GET/generic/accounts/user-role.yml
+GET/generic/accounts/
+GET/generic/userinfo.yml
+GET/generic/.guard
+GET/generic/
+GET/embedding/platforms.yml
+GET/embedding/models.yml
+GET/embedding/
+POST/vault/secret/delete.yml
+POST/vault/secret/create.yml
+POST/vault/secret/
+POST/vault/
+POST/services/enrich.yml
+POST/services/.guard
+POST/services/
+POST/prompt-configuration/save.yml
+POST/prompt-configuration/
+POST/llm-connections/usage/check.yml
+POST/llm-connections/usage/
+POST/llm-connections/cost/update.yml
+POST/llm-connections/cost/
+POST/llm-connections/update-status.yml
+POST/llm-connections/get.yml
+POST/llm-connections/exists.yml
+POST/llm-connections/edit.yml
+POST/llm-connections/delete.yml
+POST/llm-connections/add.yml
+POST/llm-connections/
+POST/inference/results/test/store.yml
+POST/inference/results/test/
+POST/inference/results/production/store.yml
+POST/inference/results/production/
+POST/inference/results/view.yml
+POST/inference/results/
+POST/inference/test.yml
+POST/inference/production.yml
+POST/inference/
+POST/indexing/callback.yml
+POST/indexing/.guard
+POST/indexing/
+POST/api-tools/index.yml
+POST/api-tools/.guard
+POST/api-tools/
+TEMPLATES/check-user-authority-admin.yml Added/Modified: /home/runner/work/Buerokratt-DSL/Buerokratt-DSL/Ruuter/private/v2/backoffice/GET/.guard
+/home/runner/work/Buerokratt-DSL/Buerokratt-DSL/Ruuter/private/v2/backoffice/POST/chats/ended/download.yml
+
+### DataMapper/backoffice/hbs
+Deleted: transform_source_files_to_search_deletes.handlebars
+transform_source_files_to_s3_paths.handlebars
+transform_source_files_to_include_paths.handlebars
+transform_source_files_to_exclude_paths.handlebars
+prepare_document.handlebars
+prepare_delete_files.handlebars
+merge_upload_urls_with_metadata.handlebars
+map_paths_for_source_file.handlebars
+map_paths.handlebars
+generate_source_file_paths.handlebars
+generate_source_file_metadata.handlebars
+generate_source_file_ids.handlebars
+format_excluded_folders_for_zip.handlebars
+extract_file_names.handlebars
+enrich_signed_urls.handlebars
+enrich_files_with_uploaded_by.handlebars
+enrich_file_names_with_subsector.handlebars
+
+## Training Changes
+No changes detected.
+
+## Analytics Changes
+No changes detected.
+
+## Service Changes
+No changes detected.
+
+## CronManager Changes
+### CronManager
+Deleted: rag-search/script/vector_indexer_pipeline.sh
+rag-search/script/store_secrets_in_vault.sh
+rag-search/script/service_enrichment.sh
+rag-search/script/load_constants.sh
+rag-search/script/langfuse_queue_depth.sh
+rag-search/script/langfuse_queue_depth.py
+rag-search/script/dragonfly_metrics.sh
+rag-search/script/dragonfly_metrics.py
+rag-search/script/delete_secrets_from_vault.sh
+rag-search/script/budget_reset.sh
+rag-search/script/api_tool_indexer.sh
+rag-search/script/agency_data_resync.sh
+rag-search/script/
+rag-search/config/config.ini
+rag-search/config/
+rag-search/DSL/store_in_vault.yml
+rag-search/DSL/service_enrichment.yml
+rag-search/DSL/reset.yml
+rag-search/DSL/langfuse_queue_depth.yml
+rag-search/DSL/initiate_vector_indexer.yml
+rag-search/DSL/dragonfly_metrics.yml
+rag-search/DSL/delete_from_vault.yml
+rag-search/DSL/data_resync.yml
+rag-search/DSL/api_tool_indexer.yml
+rag-search/DSL/
+rag-search/
+
+## CKB Changes
+### Liquibase/ckb
+ Added/Modified: /home/runner/work/Buerokratt-DSL/Buerokratt-DSL/Liquibase/ckb/liquibase.properties
+
+## LLM Changes
+No changes detected.
+
+
+
 # Sync Run - 2026-12-01 11:29:18
 
 ## Chatbot Changes
