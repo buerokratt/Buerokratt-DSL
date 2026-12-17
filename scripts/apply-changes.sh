@@ -7,7 +7,6 @@ if [ -f "Ruuter/private/v2/training/GET/internal/return-file-locations.yml" ]; t
     Ruuter/private/v2/training/GET/internal/return-file-locations.yml
 fi
 
-rm -f Liquibase/backoffice/changelog/20250211084322-add-request-nonces.sql
 
 cat > Ruuter/private/v2/backoffice/GET/.guard <<'EOF'
 guard_success:
